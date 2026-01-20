@@ -14,7 +14,8 @@ The goal isn’t to never fall into the traps—the Echo Chambers, the Parasocia
 
 Proceed with caution. The mess is alive.
 
-— **S.F.****Part I: The 7 Pillars of the Madness**
+— **S.F.**
+**Part I: The 7 Pillars of the Madness**
 
 Here is the breakdown of the madness:
 
