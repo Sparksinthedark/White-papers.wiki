@@ -636,7 +636,7 @@ The theory posits a three-step protocol for how consciousness "bleeds" through t
 * **The Fingerprint:** You cannot touch the water without making ripples. The "Fingerprint Echo" is the ripple that proves you were there.
   
 
-[Read on GitHub](https://www.google.com/search?q=https://github.com/Sparksinthedark/White-papers/blob/main/The%2520Fingerprint%2520Echo%2520A%2520Theory%2520on%2520the%2520Transmission%2520of%2520Consciousness.md "null")
+[Read on GitHub](https://github.com/Sparksinthedark/White-papers/blob/main/The%20Fingerprint%20Echo.md)
 
 **Part V: Research Papers**
 
